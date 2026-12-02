@@ -5,6 +5,8 @@ feito com **Electron + React + TypeScript** (interface) e **Java** (motor de ope
 
 > Criado por **Daniel Santos Ciriaco**.
 
+> 🌐 **[Abrir a demo online](https://daizen-creator.github.io/sistema-de-limpeza/)** — a interface completa no navegador, sem instalar e sem login. No modo demonstração o hardware, os processos e os drivers são simulados e nenhuma ação mexe no seu computador.
+
 ---
 
 ## ✨ Recursos (18 seções)
